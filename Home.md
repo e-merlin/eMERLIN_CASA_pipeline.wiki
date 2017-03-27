@@ -6,7 +6,20 @@ Before making any changes please follow the link on how to use Github efficientl
 
 The various meeting minutes can be found [[here | Minutes]]:
 
-The test data used to develop the pipeline can be downloaded from the below links. It is mixed mode and a summary of the spws and a listobs output are below each link: 
+The test data used to develop the pipeline can be downloaded from the below links.
+
+**Small tests**
+
+[TEST1_L](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST1_L/DATA/TEST1_L.fits) (12MB)
+
+[TEST2_C1](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST2_C1/DATA/TEST2_C1.fits) (14MB)
+
+[TEST3_K](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST3_K/DATA/TEST3_K.fits) (19MB)
+
+[TEST4_2s](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST2_C1/DATA/TEST2_C1.fits) (14MB) (Three sources: Target, Phase calibrator, 3C84)
+
+**Mixed mode**
+It is mixed mode and a summary of the spws and a listobs output are below each link: 
 
 [L-Band/1.4GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/CY1012_L_20140207.fits) (~33GB)
 
