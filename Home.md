@@ -17,5 +17,5 @@ The test data used to develop the pipeline can be downloaded from the below link
 [C-Band/5GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/CY1012_C_20140130.fits)
 
 * spw 0-3 = 128MHz (continuum) 
-* spw 4 = 16MHZ (spectral line)
+* spw 4 = 16MHz (spectral line)
 * spw 5-7 = 32MHz wide (spectral line)
