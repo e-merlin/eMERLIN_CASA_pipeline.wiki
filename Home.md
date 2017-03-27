@@ -4,7 +4,7 @@ The wiki will hold many different things, such as usage of pipeline, coding ethi
 
 Before making any changes please follow the link on how to use Github efficiently: [[Coding Practices|Coding Practices]]
 
-The various meeting minutes can be found here [[here | Minutes]]:
+The various meeting minutes can be found [[here | Minutes]]:
 
 The test data used to develop the pipeline can be downloaded from the below links. It is mixed mode and a summary of the spws and a listobs output are below each link: 
 
