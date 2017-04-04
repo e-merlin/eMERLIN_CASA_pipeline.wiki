@@ -16,7 +16,9 @@ The test data used to develop the pipeline can be downloaded from the below link
 
 [TEST3_K](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST3_K/DATA/TEST3_K.fits) (19MB)
 
-[TEST4_2s](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST4_2s/DATA/TEST4_2s.fits) (236MB) (Three sources: Target, Phase calibrator, 3C84)
+[TEST4_3s](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST4_3s/DATA/TEST4_3s.fits) (236MB) (Three sources: Target, Phase calibrator, 1407+284)
+
+[TEST5_4s](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST5_4s.fits) (21GB) (Four sources: Target, Phase calibrator, 1331+305,1407+284, L band).
 
 **Mixed mode**
 It is mixed mode and a summary of the spws and a listobs output are below each link: 
