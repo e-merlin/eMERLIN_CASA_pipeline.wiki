@@ -29,7 +29,7 @@ L-Band/1.4GHz (~33GB)
 * spw 1 = 32MHz (spectral line)
 * spw 2-7 = 64MHz (continuum)
 
-[C-Band/5GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/C-band_20140130/) (~31GB)
+[C-Band/5GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/C-band_20140130/) (~156GB)
 
 or using wget: 
 
