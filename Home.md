@@ -23,21 +23,21 @@ The test data used to develop the pipeline can be downloaded from the below link
 **Mixed mode**
 It is mixed mode and a summary of the spws and a listobs output are below each link: 
 
-[L-Band/1.4GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/L-band_20140207_2/) (~160GB)
+[L-Band/1.4GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/L-band/) (~160GB)
 
 or using wget:
 
-    wget -r -np http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/L-band_20140207_2/
+    wget -r -np http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/L-band/
 
 * spw 0 = 16MHz (spectral line)
 * spw 1 = 32MHz (spectral line)
 * spw 2-7 = 64MHz (continuum)
 
-[C-Band/5GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/C-band_20140130/) (~156GB)
+[C-Band/5GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/C-band/) (~156GB)
 
 or using wget: 
 
-    wget -r -np http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/C-band_20140130/
+    wget -r -np http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/C-band/
 
 * spw 0-3 = 128MHz (continuum) 
 * spw 4 = 16MHz (spectral line)
