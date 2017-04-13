@@ -13,7 +13,7 @@ This page holds all of the links to the test data used in the development of the
 [TEST5_4s](http://almanas.jb.man.ac.uk/jmoldon/emerlin/CASA_pipeline/test_files/TEST5_4s.fits) (21GB) (Four sources: Target, Phase calibrator, 1331+305,1407+284, L band).
 
 **Mixed mode**
-It is mixed mode and a summary of the spws and a listobs output are below each link: 
+A summary of the spws and a listobs output are below each link: 
 
 [L-Band/1.4GHz](http://www.jb.man.ac.uk/~radcliff/exchange/CASA_pipeline/test_data/L-band/) (~160GB)
 
