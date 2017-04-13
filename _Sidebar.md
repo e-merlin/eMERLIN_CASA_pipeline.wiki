@@ -1,4 +1,4 @@
-[[Home|CASA eMERLIN Wiki]]
+[[Home|Home]]
 
 [[Pipeline Meeting Minutes | Minutes]]
 
