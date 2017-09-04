@@ -24,5 +24,11 @@ Test conclusions:
 - The rest of the steps after averaging does not make a difference.
 - I see the same behaviour on unaveraged data.
 
+Notes on Aoflagger:
+- Aoflagger is very slow if the data to be flagged cannot be loaded with the available RAM, because it has to write everything on disk. It is very fast if it can process the data in RAM.
+- In this case, the flagging times for sources 1331+305, 1407+284, 0319+415 (about 1h or data each) were about 5 minutes.
+- The flagging time for the phase calibrator was about 18 min.
+- The flagging time for the target source was 4.5 hours. Probably these part of the data was too big.
+
 
 
