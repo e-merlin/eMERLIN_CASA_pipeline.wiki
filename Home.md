@@ -22,3 +22,5 @@ Before making any changes please follow the link on how to use Github efficientl
 The various meeting minutes can be found [[here | Minutes]]:
 
 The test data used to develop the pipeline can be downloaded [[here | Test Data]].
+
+Timing information. Information on how long does it take to process a data set [[here | timing]]
