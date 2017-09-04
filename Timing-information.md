@@ -8,7 +8,7 @@ General conclusions:
 
 Details:
 
-The test was conducted on richards (12 CPU @ 3.50GHz, 64 GB of RAM). The data set if 184 GB in the original fits format. ms2mms was not used, so everything is run on a MS (not an MMS).
+The test was conducted on richards (12 CPU @ 3.50GHz, 64 GB of RAM). The data set is a 12h L-band observation, 512 chan/spw and 1 sec integration time. The original file size is 184 GB in fits IDI format. In the split step the data are averaged to 128 chan/spw and 2 sec integration time. Task ms2mms was not used, so everything is run on a MS (not an MMS).
 
 Times to run different steps **with setToCasaOrder**:
 ![summary_test2_1](https://user-images.githubusercontent.com/1053066/30023014-b566fa5e-9165-11e7-8d4e-c4906bf3634e.png)
