@@ -6,6 +6,9 @@ See the README file packaged with the pipeline on how to use the pipeline.
 
 Common problems are documented [[here|Common Problems]]. If you cannot find your solution on this page please raise an issue and we will try to address it.
 
+Task summary: [summary.pdf](files/summary.pdf "summary.pdf")
+
+
 ### External packages
 The eMERLIN CASA pipeline requires:
 1. CASA
